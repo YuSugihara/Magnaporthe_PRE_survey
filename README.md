@@ -3,7 +3,7 @@
 Comparative genomics scripts and analysis outputs for surveying the seven Pmk1-regulated effectors (`PRE1`–`PRE7`) across 106 *Magnaporthe* genome assemblies (97 *M. oryzae* across nine lineages, 7 *M. grisea*, and 2 *M. pennisetigena*).
 
 <p align="center">
-  <img src="03_species_phylogeny/data/results/3.2_magnaporthe_pre_phylogeny_circular.png" alt="PRE1-PRE7 distribution across 106 Magnaporthe genome assemblies mapped onto the BUSCO species phylogeny" width="440">
+  <img src="03_species_phylogeny/data/results/3.2_magnaporthe_pre_phylogeny_circular.png" alt="PRE1-PRE7 distribution across 106 Magnaporthe genome assemblies mapped onto the BUSCO species phylogeny" width="680">
   <br>
   <em>Distribution of PRE1–PRE7 across 106 Magnaporthe genome assemblies mapped onto the BUSCO species phylogeny.</em>
 </p>
