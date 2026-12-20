@@ -1,0 +1,107 @@
+Isolate_ID	NCBI_Assembly_Accession	Assembly_Name	Organism_Name	Host_Lineage	Clade_Label	Publication	Genome_File	Genome_Prefix
+Y34	GCA_000292585.1	MoY34_2.0	Pyricularia oryzae	Oryza	Oryza		GCA_000292585.1_MoY34_2.0_genomic.fna.gz	GCA_000292585.1_MoY34_2.0_genomic
+P131	GCA_000292605.2	PoP131	Pyricularia oryzae	Oryza	Oryza		GCA_000292605.2_PoP131_genomic.fna.gz	GCA_000292605.2_PoP131_genomic
+KJ201	GCA_000376685.2	MoKJ201_3	Pyricularia oryzae	Oryza	Oryza		GCA_000376685.2_MoKJ201_3_genomic.fna.gz	GCA_000376685.2_MoKJ201_3_genomic
+HN19311	GCA_000475075.1	HN19311_genome_assembly	Pyricularia oryzae	Oryza	Oryza		GCA_000475075.1_HN19311_genome_assembly_genomic.fna.gz	GCA_000475075.1_HN19311_genome_assembly_genomic
+98-06	GCA_000805855.1	ASM80585v1	Pyricularia oryzae	Oryza	Oryza		GCA_000805855.1_ASM80585v1_genomic.fna.gz	GCA_000805855.1_ASM80585v1_genomic
+B157	GCA_000832285.1	M_oryzae_b157_v1	Pyricularia oryzae	Oryza	Oryza		GCA_000832285.1_M_oryzae_b157_v1_genomic.fna.gz	GCA_000832285.1_M_oryzae_b157_v1_genomic
+MG01	GCA_000969745.1	M_ oryzae_MG01_v1	Pyricularia oryzae	Oryza	Oryza		GCA_000969745.1_M_oryzae_MG01_v1_genomic.fna.gz	GCA_000969745.1_M_oryzae_MG01_v1_genomic
+EI9411	GCA_001548775.1	EI9411	Pyricularia oryzae	Eleusine	Eleusine		GCA_001548775.1_EI9411_genomic.fna.gz	GCA_001548775.1_EI9411_genomic
+EI9604	GCA_001548785.1	EI9604	Pyricularia oryzae	Eleusine	Eleusine		GCA_001548785.1_EI9604_genomic.fna.gz	GCA_001548785.1_EI9604_genomic
+DS9461	GCA_001548795.1	DS9461	Pyricularia grisea	M. grisea	M. grisea		GCA_001548795.1_DS9461_genomic.fna.gz	GCA_001548795.1_DS9461_genomic
+DS0505	GCA_001548815.1	ASM154881v1	Pyricularia grisea	M. grisea	M. grisea		GCA_001548815.1_ASM154881v1_genomic.fna.gz	GCA_001548815.1_ASM154881v1_genomic
+SV9610	GCA_001548845.1	SV9610	Pyricularia oryzae	Setaria	Setaria		GCA_001548845.1_SV9610_genomic.fna.gz	GCA_001548845.1_SV9610_genomic
+SV9623	GCA_001548855.1	SV9623	Pyricularia oryzae	Setaria	Setaria		GCA_001548855.1_SV9623_genomic.fna.gz	GCA_001548855.1_SV9623_genomic
+BdJes16-1	GCA_001675595.1	ASM167559v1	Pyricularia oryzae	Triticum	Triticum		GCA_001675595.1_ASM167559v1_genomic.fna.gz	GCA_001675595.1_ASM167559v1_genomic
+BdMeh16-1	GCA_001675605.1	ASM167560v1	Pyricularia oryzae	Triticum	Triticum		GCA_001675605.1_ASM167560v1_genomic.fna.gz	GCA_001675605.1_ASM167560v1_genomic
+BdBar16-1	GCA_001675615.1	ASM167561v1	Pyricularia oryzae	Triticum	Triticum		GCA_001675615.1_ASM167561v1_genomic.fna.gz	GCA_001675615.1_ASM167561v1_genomic
+RMg-Dl	GCA_001853415.3	ASM185341v3	Pyricularia oryzae	Oryza	Oryza		GCA_001853415.3_ASM185341v3_genomic.fna.gz	GCA_001853415.3_ASM185341v3_genomic
+V86010	GCA_002105295.1	ASM210529v1	Pyricularia oryzae	Oryza	Oryza		GCA_002105295.1_ASM210529v1_genomic.fna.gz	GCA_002105295.1_ASM210529v1_genomic
+B2	GCA_002218465.1	ASM221846v1	Pyricularia oryzae	Triticum	Triticum		GCA_002218465.1_ASM221846v1_genomic.fna.gz	GCA_002218465.1_ASM221846v1_genomic
+P-0028	GCA_002218475.1	P-0028	Pyricularia oryzae	Lolium	Lolium		GCA_002218475.1_P-0028_genomic.fna.gz	GCA_002218475.1_P-0028_genomic
+P-0029	GCA_002218485.1	ASM221848v1	Pyricularia oryzae	Triticum	Triticum		GCA_002218485.1_ASM221848v1_genomic.fna.gz	GCA_002218485.1_ASM221848v1_genomic
+FJ81278	GCA_002368475.1	ASM236847v1	Pyricularia oryzae	Oryza	Oryza		GCA_002368475.1_ASM236847v1_genomic.fna.gz	GCA_002368475.1_ASM236847v1_genomic
+WBKY11	GCA_002924685.1	ASM292468v1	Pyricularia oryzae	Lolium	Lolium		GCA_002924685.1_ASM292468v1_genomic.fna.gz	GCA_002924685.1_ASM292468v1_genomic
+T25	GCA_002924745.1	ASM292474v1	Pyricularia oryzae	Triticum	Triticum		GCA_002924745.1_ASM292474v1_genomic.fna.gz	GCA_002924745.1_ASM292474v1_genomic
+TF05-1	GCA_002924755.1	ASM292475v1	Pyricularia oryzae	Lolium	Lolium		GCA_002924755.1_ASM292475v1_genomic.fna.gz	GCA_002924755.1_ASM292475v1_genomic
+SSFL14-3	GCA_002924785.1	ASM292478v1	Pyricularia oryzae	Stenotaphrum	Stenotaphrum		GCA_002924785.1_ASM292478v1_genomic.fna.gz	GCA_002924785.1_ASM292478v1_genomic
+SSFL02-1	GCA_002924795.1	ASM292479v1	Pyricularia oryzae	Stenotaphrum	Stenotaphrum		GCA_002924795.1_ASM292479v1_genomic.fna.gz	GCA_002924795.1_ASM292479v1_genomic
+PL3-1	GCA_002924825.1	ASM292482v1	Pyricularia oryzae	Lolium	Lolium		GCA_002924825.1_ASM292482v1_genomic.fna.gz	GCA_002924825.1_ASM292482v1_genomic
+PL2-1	GCA_002924835.1	ASM292483v1	Pyricularia oryzae	Lolium	Lolium		GCA_002924835.1_ASM292483v1_genomic.fna.gz	GCA_002924835.1_ASM292483v1_genomic
+PH42	GCA_002924865.1	ASM292486v1	Pyricularia oryzae	Eleusine	Eleusine		GCA_002924865.1_ASM292486v1_genomic.fna.gz	GCA_002924865.1_ASM292486v1_genomic
+Pg1213-22	GCA_002924875.1	ASM292487v1	Pyricularia oryzae	Lolium	Lolium		GCA_002924875.1_ASM292487v1_genomic.fna.gz	GCA_002924875.1_ASM292487v1_genomic
+P3	GCA_002924885.1	ASM292488v1	Pyricularia oryzae	Triticum	Triticum		GCA_002924885.1_ASM292488v1_genomic.fna.gz	GCA_002924885.1_ASM292488v1_genomic
+ML33	GCA_002924965.1	ASM292496v1	Pyricularia oryzae	Oryza	Oryza		GCA_002924965.1_ASM292496v1_genomic.fna.gz	GCA_002924965.1_ASM292496v1_genomic
+IE1K	GCA_002924985.1	ASM292498v1	Pyricularia oryzae	Oryza	Oryza		GCA_002924985.1_ASM292498v1_genomic.fna.gz	GCA_002924985.1_ASM292498v1_genomic
+IC17	GCA_002925025.1	ASM292502v1	Pyricularia oryzae	Oryza	Oryza		GCA_002925025.1_ASM292502v1_genomic.fna.gz	GCA_002925025.1_ASM292502v1_genomic
+IB49	GCA_002925045.1	ASM292504v1	Pyricularia oryzae	Oryza	Oryza		GCA_002925045.1_ASM292504v1_genomic.fna.gz	GCA_002925045.1_ASM292504v1_genomic
+IB33	GCA_002925065.1	ASM292506v1	Pyricularia oryzae	Oryza	Oryza		GCA_002925065.1_ASM292506v1_genomic.fna.gz	GCA_002925065.1_ASM292506v1_genomic
+IA1	GCA_002925085.1	ASM292508v1	Pyricularia oryzae	Oryza	Oryza		GCA_002925085.1_ASM292508v1_genomic.fna.gz	GCA_002925085.1_ASM292508v1_genomic
+HO	GCA_002925105.1	ASM292510v1	Pyricularia oryzae	Lolium	Lolium		GCA_002925105.1_ASM292510v1_genomic.fna.gz	GCA_002925105.1_ASM292510v1_genomic
+GrF52	GCA_002925145.1	ASM292514v1	Pyricularia oryzae	Setaria	Setaria		GCA_002925145.1_ASM292514v1_genomic.fna.gz	GCA_002925145.1_ASM292514v1_genomic
+GG11	GCA_002925155.1	ASM292515v1	Pyricularia oryzae	Lolium	Lolium		GCA_002925155.1_ASM292515v1_genomic.fna.gz	GCA_002925155.1_ASM292515v1_genomic
+G22	GCA_002925165.1	ASM292516v1	Pyricularia oryzae	Eleusine	Eleusine		GCA_002925165.1_ASM292516v1_genomic.fna.gz	GCA_002925165.1_ASM292516v1_genomic
+G17	GCA_002925205.1	ASM292520v1	Pyricularia oryzae	Eragrostis	Eragrostis		GCA_002925205.1_ASM292520v1_genomic.fna.gz	GCA_002925205.1_ASM292520v1_genomic
+FH	GCA_002925225.1	ASM292522v1	Pyricularia oryzae	Lolium	Lolium		GCA_002925225.1_ASM292522v1_genomic.fna.gz	GCA_002925225.1_ASM292522v1_genomic
+DsLIZ	GCA_002925245.1	ASM292524v1	Pyricularia grisea	M. grisea	M. grisea		GCA_002925245.1_ASM292524v1_genomic.fna.gz	GCA_002925245.1_ASM292524v1_genomic
+CHW	GCA_002925285.1	ASM292528v1	Pyricularia oryzae	Lolium	Lolium		GCA_002925285.1_ASM292528v1_genomic.fna.gz	GCA_002925285.1_ASM292528v1_genomic
+CHRF	GCA_002925295.1	ASM292529v1	Pyricularia oryzae	Lolium	Lolium		GCA_002925295.1_ASM292529v1_genomic.fna.gz	GCA_002925295.1_ASM292529v1_genomic
+Br7	GCA_002925335.1	ASM292533v1	Pyricularia oryzae	Triticum	Triticum		GCA_002925335.1_ASM292533v1_genomic.fna.gz	GCA_002925335.1_ASM292533v1_genomic
+Br80	GCA_002925345.1	ASM292534v1	Pyricularia oryzae	Triticum	Triticum		GCA_002925345.1_ASM292534v1_genomic.fna.gz	GCA_002925345.1_ASM292534v1_genomic
+Bm88324	GCA_002925385.1	ASM292538v1	Pyricularia oryzae	Brachiaria	Brachiaria 1		GCA_002925385.1_ASM292538v1_genomic.fna.gz	GCA_002925385.1_ASM292538v1_genomic
+Bd8401	GCA_002925405.1	ASM292540v1	Pyricularia oryzae	Brachiaria	Brachiaria 2		GCA_002925405.1_ASM292540v1_genomic.fna.gz	GCA_002925405.1_ASM292540v1_genomic
+B51	GCA_002925415.1	ASM292541v1	Pyricularia oryzae	Eleusine	Eleusine		GCA_002925415.1_ASM292541v1_genomic.fna.gz	GCA_002925415.1_ASM292541v1_genomic
+PM1	GCA_003013045.1	ASM301304v1	Pyricularia pennisetigena	M. pennisetigena	M. pennisetigena		GCA_003013045.1_ASM301304v1_genomic.fna.gz	GCA_003013045.1_ASM301304v1_genomic
+87-120	GCA_003013125.1	ASM301312v1	Pyricularia oryzae	Oryza	Oryza		GCA_003013125.1_ASM301312v1_genomic.fna.gz	GCA_003013125.1_ASM301312v1_genomic
+MZ5-1-6	GCA_004346965.1	ASM434696v1	Pyricularia oryzae	Eleusine	Eleusine	https://doi.org/10.1093/molbev/msz045	GCA_004346965.1_ASM434696v1_genomic.fna.gz	GCA_004346965.1_ASM434696v1_genomic
+B71	GCA_004785725.2	ASM478572v2	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.1371/journal.pgen.1008272	GCA_004785725.2_ASM478572v2_genomic.fna.gz	GCA_004785725.2_ASM478572v2_genomic
+LpKY97	GCA_012272995.1	ASM1227299v1	Pyricularia oryzae	Lolium	Lolium		GCA_012272995.1_ASM1227299v1_genomic.fna.gz	GCA_012272995.1_ASM1227299v1_genomic
+Br35	GCA_012978435.1	ASM1297843v1	Pyricularia oryzae	Brachiaria	Brachiaria 1		GCA_012978435.1_ASM1297843v1_genomic.fna.gz	GCA_012978435.1_ASM1297843v1_genomic
+EA18	GCA_021764705.1	ASM2176470v1	Pyricularia oryzae	Oryza	Oryza		GCA_021764705.1_ASM2176470v1_genomic.fna.gz	GCA_021764705.1_ASM2176470v1_genomic
+D1/s49	GCA_024704135.1	ASM2470413v1	Pyricularia grisea	M. grisea	M. grisea		GCA_024704135.1_ASM2470413v1_genomic.fna.gz	GCA_024704135.1_ASM2470413v1_genomic
+KEN54-20	GCA_025727595.1	ASM2572759v1	Pyricularia oryzae	Oryza	Oryza		GCA_025727595.1_ASM2572759v1_genomic.fna.gz	GCA_025727595.1_ASM2572759v1_genomic
+T3	GCA_030718865.1	ASM3071886v1	Pyricularia oryzae	Triticum	Triticum		GCA_030718865.1_ASM3071886v1_genomic.fna.gz	GCA_030718865.1_ASM3071886v1_genomic
+Br48	GCA_036493215.1	Br48_v3	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.1093/molbev/msad186	GCA_036493215.1_Br48_v3_genomic.fna.gz	GCA_036493215.1_Br48_v3_genomic
+O-219	GCA_043231905.1	KSU_PyrO_219_1	Pyricularia oryzae	Oryza	Oryza		GCA_043231905.1_KSU_PyrO_219_1_genomic.fna.gz	GCA_043231905.1_KSU_PyrO_219_1_genomic
+O-137	GCA_043231915.1	KSU_PyrO_137_1	Pyricularia oryzae	Oryza	Oryza		GCA_043231915.1_KSU_PyrO_137_1_genomic.fna.gz	GCA_043231915.1_KSU_PyrO_137_1_genomic
+O-135	GCA_043231925.1	KSU_PyrO_135_1	Pyricularia oryzae	Oryza	Oryza		GCA_043231925.1_KSU_PyrO_135_1_genomic.fna.gz	GCA_043231925.1_KSU_PyrO_135_1_genomic
+Guy11	GCA_046718735.1	KSU_PyrO_Guy11_1	Pyricularia oryzae	Oryza	Oryza		GCA_046718735.1_KSU_PyrO_Guy11_1_genomic.fna.gz	GCA_046718735.1_KSU_PyrO_Guy11_1_genomic
+US71	GCA_900474175.3	US71_genome_polished_no_mito	Pyricularia oryzae	Setaria	Setaria		GCA_900474175.3_US71_genome_polished_no_mito_genomic.fna.gz	GCA_900474175.3_US71_genome_polished_no_mito_genomic
+CD156	GCA_900474475.3	CD156_genome_polished_no_mito	Pyricularia oryzae	Eleusine	Eleusine		GCA_900474475.3_CD156_genome_polished_no_mito_genomic.fna.gz	GCA_900474475.3_CD156_genome_polished_no_mito_genomic
+BR32	GCA_900474545.3	BR32_genome_polished_no_mito	Pyricularia oryzae	Triticum	Triticum		GCA_900474545.3_BR32_genome_polished_no_mito_genomic.fna.gz	GCA_900474545.3_BR32_genome_polished_no_mito_genomic
+FR13	GCA_900474655.3	FR13_genome_polished_no_mito	Pyricularia oryzae	Oryza	Oryza		GCA_900474655.3_FR13_genome_polished_no_mito_genomic.fna.gz	GCA_900474655.3_FR13_genome_polished_no_mito_genomic
+AG059	GCA_905066965.2	AG059_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905066965.2_AG059_contigs_polished_genomic.fna.gz	GCA_905066965.2_AG059_contigs_polished_genomic
+AG038	GCA_905067005.2	AG038_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067005.2_AG038_contigs_polished_genomic.fna.gz	GCA_905067005.2_AG038_contigs_polished_genomic
+AG098	GCA_905067015.2	AG098_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067015.2_AG098_contigs_polished_genomic.fna.gz	GCA_905067015.2_AG098_contigs_polished_genomic
+AG006	GCA_905067025.2	AG006_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067025.2_AG006_contigs_polished_genomic.fna.gz	GCA_905067025.2_AG006_contigs_polished_genomic
+AG039	GCA_905067035.2	AG039_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067035.2_AG039_contigs_polished_genomic.fna.gz	GCA_905067035.2_AG039_contigs_polished_genomic
+AG002	GCA_905067045.2	AG002_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067045.2_AG002_contigs_polished_genomic.fna.gz	GCA_905067045.2_AG002_contigs_polished_genomic
+AG032	GCA_905067055.2	AG032_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067055.2_AG032_contigs_polished_genomic.fna.gz	GCA_905067055.2_AG032_contigs_polished_genomic
+PR003	GCA_905067075.2	PR003_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067075.2_PR003_contigs_polished_genomic.fna.gz	GCA_905067075.2_PR003_contigs_polished_genomic
+San_Andrea	GCA_905067085.2	SAndrea_contigs_polished	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1093/molbev/msae164	GCA_905067085.2_SAndrea_contigs_polished_genomic.fna.gz	GCA_905067085.2_SAndrea_contigs_polished_genomic
+BTGP-1(b)	GCA_905109085.1	Assembly of M.oryzae isolate BTGP1_b genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109085.1_Assembly_of_M.oryzae_isolate_BTGP1_b_genome_genomic.fna.gz	GCA_905109085.1_Assembly_of_M.oryzae_isolate_BTGP1_b_genome_genomic
+BTJP-4(12)	GCA_905109095.1	Assembly of M.oryzae isolate BTJP4_12 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109095.1_Assembly_of_M.oryzae_isolate_BTJP4_12_genome_genomic.fna.gz	GCA_905109095.1_Assembly_of_M.oryzae_isolate_BTJP4_12_genome_genomic
+BTJP-4(11)	GCA_905109105.1	Assembly of M.oryzae isolate BTJP4_11 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109105.1_Assembly_of_M.oryzae_isolate_BTJP4_11_genome_genomic.fna.gz	GCA_905109105.1_Assembly_of_M.oryzae_isolate_BTJP4_11_genome_genomic
+BTBa-B1	GCA_905109115.1	Assembly of M.oryzae isolate BTBaB1 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109115.1_Assembly_of_M.oryzae_isolate_BTBaB1_genome_genomic.fna.gz	GCA_905109115.1_Assembly_of_M.oryzae_isolate_BTBaB1_genome_genomic
+BTBa-B2	GCA_905109125.1	Assembly of M.oryzae isolate BTBa_2 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109125.1_Assembly_of_M.oryzae_isolate_BTBa_2_genome_genomic.fna.gz	GCA_905109125.1_Assembly_of_M.oryzae_isolate_BTBa_2_genome_genomic
+BTJP-4(16)	GCA_905109245.1	Assembly of M.oryzae isolate BTJP4_16 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109245.1_Assembly_of_M.oryzae_isolate_BTJP4_16_genome_genomic.fna.gz	GCA_905109245.1_Assembly_of_M.oryzae_isolate_BTJP4_16_genome_genomic
+BTJP-4(18)	GCA_905109485.1	Assembly of M.oryzae isolate BTJP4_18 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109485.1_Assembly_of_M.oryzae_isolate_BTJP4_18_genome_genomic.fna.gz	GCA_905109485.1_Assembly_of_M.oryzae_isolate_BTJP4_18_genome_genomic
+BTJP-4(6)	GCA_905109745.1	Assembly of M.oryzae isolate BTJP4_6 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109745.1_Assembly_of_M.oryzae_isolate_BTJP4_6_genome_genomic.fna.gz	GCA_905109745.1_Assembly_of_M.oryzae_isolate_BTJP4_6_genome_genomic
+BTTrp-6	GCA_905109775.1	Assembly of M.oryzae isolate BTTrp_6 genome	Pyricularia oryzae	Brachiaria	Brachiaria 2	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109775.1_Assembly_of_M.oryzae_isolate_BTTrp_6_genome_genomic.fna.gz	GCA_905109775.1_Assembly_of_M.oryzae_isolate_BTTrp_6_genome_genomic
+BTJP-4(3)	GCA_905109785.1	Assembly of M.oryzae isolate BTJP4_3 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109785.1_Assembly_of_M.oryzae_isolate_BTJP4_3_genome_genomic.fna.gz	GCA_905109785.1_Assembly_of_M.oryzae_isolate_BTJP4_3_genome_genomic
+BTMP-S-13(1)	GCA_905109815.1	Assembly of M.oryzae isolate BTMP_S13_1 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109815.1_Assembly_of_M.oryzae_isolate_BTMP_S13_1_genome_genomic.fna.gz	GCA_905109815.1_Assembly_of_M.oryzae_isolate_BTMP_S13_1_genome_genomic
+BTGP-6(g)	GCA_905109825.1	Assembly of M.oryzae isolate BTGP_6_g genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109825.1_Assembly_of_M.oryzae_isolate_BTGP_6_g_genome_genomic.fna.gz	GCA_905109825.1_Assembly_of_M.oryzae_isolate_BTGP_6_g_genome_genomic
+BTTrp-5	GCA_905109925.1	Assembly of M.oryzae isolate BTTrp_5 genome	Pyricularia oryzae	Brachiaria	Brachiaria 2	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905109925.1_Assembly_of_M.oryzae_isolate_BTTrp_5_genome_genomic.fna.gz	GCA_905109925.1_Assembly_of_M.oryzae_isolate_BTTrp_5_genome_genomic
+BTGP-6(e)	GCA_905114805.1	Assembly of M.oryzae isolate BTGP_6_e genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905114805.1_Assembly_of_M.oryzae_isolate_BTGP_6_e_genome_genomic.fna.gz	GCA_905114805.1_Assembly_of_M.oryzae_isolate_BTGP_6_e_genome_genomic
+BTGP-6(f)	GCA_905114815.1	Assembly of M.oryzae isolate BTGP_6_f genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905114815.1_Assembly_of_M.oryzae_isolate_BTGP_6_f_genome_genomic.fna.gz	GCA_905114815.1_Assembly_of_M.oryzae_isolate_BTGP_6_f_genome_genomic
+BTGP-6(h)	GCA_905114825.1	Assembly of M.oryzae isolate BTGP_6_h genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905114825.1_Assembly_of_M.oryzae_isolate_BTGP_6_h_genome_genomic.fna.gz	GCA_905114825.1_Assembly_of_M.oryzae_isolate_BTGP_6_h_genome_genomic
+BTJP-4(1)	GCA_905125175.1	Assembly of M.oryzae isolate BTJP_4_1 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905125175.1_Assembly_of_M.oryzae_isolate_BTJP_4_1_genome_genomic.fna.gz	GCA_905125175.1_Assembly_of_M.oryzae_isolate_BTJP_4_1_genome_genomic
+BTJP-4(5)	GCA_905186785.1	Assembly of M.oryzae isolate BTJP4_5 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905186785.1_Assembly_of_M.oryzae_isolate_BTJP4_5_genome_genomic.fna.gz	GCA_905186785.1_Assembly_of_M.oryzae_isolate_BTJP4_5_genome_genomic
+BTMP-S-13(2)	GCA_905186795.1	Assembly of M.oryzae isolate BTMP_S_13_2 genome	Pyricularia oryzae	Triticum	Triticum	https://doi.org/10.6084/m9.figshare.5236381.v1	GCA_905186795.1_Assembly_of_M.oryzae_isolate_BTMP_S_13_2_genome_genomic.fna.gz	GCA_905186795.1_Assembly_of_M.oryzae_isolate_BTMP_S_13_2_genome_genomic
+O23	GCA_944606235.1	O23_contigs_polished	Pyricularia oryzae	Oryza	Oryza		GCA_944606235.1_O23_contigs_polished_genomic.fna.gz	GCA_944606235.1_O23_contigs_polished_genomic
+GE16_2	GCA_944952825.1	GE16_2_contigs_polished	Pyricularia grisea	M. grisea	M. grisea		GCA_944952825.1_GE16_2_contigs_polished_genomic.fna.gz	GCA_944952825.1_GE16_2_contigs_polished_genomic
+GE3	GCA_944989265.1	GE3_contigs_polished	Pyricularia grisea	M. grisea	M. grisea		GCA_944989265.1_GE3_contigs_polished_genomic.fna.gz	GCA_944989265.1_GE3_contigs_polished_genomic
+Br62	GCA_963556445.1	Br62_assembly	Pyricularia oryzae	Eleusine	Eleusine	https://doi.org/10.1093/molbev/msae164	GCA_963556445.1_Br62_assembly_genomic.fna.gz	GCA_963556445.1_Br62_assembly_genomic
+70-15	GCF_000002495.2	MG8	Pyricularia oryzae	Oryza	Oryza	https://doi.org/10.1038/nature03449	GCF_000002495.2_MG8_genomic.fna.gz	GCF_000002495.2_MG8_genomic
+Br36	GCF_004337985.1	PpBr36	Pyricularia pennisetigena	M. pennisetigena	M. pennisetigena		GCF_004337985.1_PpBr36_genomic.fna.gz	GCF_004337985.1_PpBr36_genomic
+NI907	GCF_004355905.1	PgNI	Pyricularia grisea	M. grisea	M. grisea	https://doi.org/10.1093/molbev/msz045	GCF_004355905.1_PgNI_genomic.fna.gz	GCF_004355905.1_PgNI_genomic

@@ -1,0 +1,107 @@
+NCBI_Assembly_Accession	Isolate_ID	Host_Lineage	Clade_Label	Organism_Name	PRE1	PRE2	PRE3	PRE4	PRE5	PRE6	PRE7	PRE1_Copy	PRE2_Copy	PRE3_Copy	PRE4_Copy	PRE5_Copy	PRE6_Copy	PRE7_Copy
+GCA_000292585.1	Y34	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_000292605.2	P131	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_000376685.2	KJ201	Oryza	Oryza	Pyricularia oryzae	Intact	Incomplete (assembly)	Intact	Intact	Incomplete (assembly)	Intact	Intact	1	1	1	1	1	1	1
+GCA_000475075.1	HN19311	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Missing	Intact	Intact	1	1	1	1	0	1	1
+GCA_000805855.1	98-06	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Missing	Intact	Intact	1	1	1	1	0	1	1
+GCA_000832285.1	B157	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_000969745.1	MG01	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	Intact	1	1	1	1	1	1	1
+GCA_001548775.1	EI9411	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Incomplete (assembly)	1	1	1	1	1	0	1
+GCA_001548785.1	EI9604	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_001548795.1	DS9461	M. grisea	M. grisea	Pyricularia grisea	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_001548815.1	DS0505	M. grisea	M. grisea	Pyricularia grisea	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_001548845.1	SV9610	Setaria	Setaria	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_001548855.1	SV9623	Setaria	Setaria	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_001675595.1	BdJes16-1	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_001675605.1	BdMeh16-1	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_001675615.1	BdBar16-1	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Incomplete (assembly)	Incomplete (assembly)	Intact	1	1	1	1	0	0	1
+GCA_001853415.3	RMg-Dl	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Missing	Intact	Intact	1	1	1	1	0	1	1
+GCA_002105295.1	V86010	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002218465.1	B2	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002218475.1	P-0028	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002218485.1	P-0029	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002368475.1	FJ81278	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Missing	Intact	Intact	1	1	1	1	0	1	1
+GCA_002924685.1	WBKY11	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_002924745.1	T25	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002924755.1	TF05-1	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002924785.1	SSFL14-3	Stenotaphrum	Stenotaphrum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Missing	1	1	1	1	1	1	0
+GCA_002924795.1	SSFL02-1	Stenotaphrum	Stenotaphrum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002924825.1	PL3-1	Lolium	Lolium	Pyricularia oryzae	Disrupted	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002924835.1	PL2-1	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002924865.1	PH42	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002924875.1	Pg1213-22	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_002924885.1	P3	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002924965.1	ML33	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002924985.1	IE1K	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Disrupted	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925025.1	IC17	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925045.1	IB49	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Missing	Intact	Intact	1	1	1	1	0	1	1
+GCA_002925065.1	IB33	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925085.1	IA1	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Disrupted	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925105.1	HO	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002925145.1	GrF52	Setaria	Setaria	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002925155.1	GG11	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_002925165.1	G22	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925205.1	G17	Eragrostis	Eragrostis	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925225.1	FH	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925245.1	DsLIZ	M. grisea	M. grisea	Pyricularia grisea	Intact	Intact	Intact	Disrupted	Intact	Intact	Intact	1	1	1	0	1	1	1
+GCA_002925285.1	CHW	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_002925295.1	CHRF	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002925335.1	Br7	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	0	1
+GCA_002925345.1	Br80	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_002925385.1	Bm88324	Brachiaria	Brachiaria 1	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925405.1	Bd8401	Brachiaria	Brachiaria 2	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_002925415.1	B51	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_003013045.1	PM1	M. pennisetigena	M. pennisetigena	Pyricularia pennisetigena	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_003013125.1	87-120	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	Incomplete (assembly)	1	1	1	1	1	1	0
+GCA_004346965.1	MZ5-1-6	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_004785725.2	B71	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_012272995.1	LpKY97	Lolium	Lolium	Pyricularia oryzae	Intact	Intact	Intact	Intact	Disrupted	Disrupted	Intact	1	1	1	1	1	1	1
+GCA_012978435.1	Br35	Brachiaria	Brachiaria 1	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_021764705.1	EA18	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_024704135.1	D1/s49	M. grisea	M. grisea	Pyricularia grisea	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_025727595.1	KEN54-20	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	2	1	1	1	1
+GCA_030718865.1	T3	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_036493215.1	Br48	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_043231905.1	O-219	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_043231915.1	O-137	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_043231925.1	O-135	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Missing	Intact	Intact	1	1	1	1	0	1	1
+GCA_046718735.1	Guy11	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_900474175.3	US71	Setaria	Setaria	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_900474475.3	CD156	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Disrupted	Intact	1	1	1	1	1	1	1
+GCA_900474545.3	BR32	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Disrupted	Intact	1	1	1	1	1	1	1
+GCA_900474655.3	FR13	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905066965.2	AG059	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905067005.2	AG038	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Disrupted	Disrupted	Intact	Intact	1	1	1	1	1	1	1
+GCA_905067015.2	AG098	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Disrupted	Disrupted	Intact	1	1	1	1	1	1	1
+GCA_905067025.2	AG006	Oryza	Oryza	Pyricularia oryzae	Disrupted	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905067035.2	AG039	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Disrupted	Disrupted	Intact	Intact	1	1	1	1	1	1	1
+GCA_905067045.2	AG002	Oryza	Oryza	Pyricularia oryzae	Intact	Disrupted	Intact	Intact	Disrupted	Intact	Intact	1	1	1	1	1	1	1
+GCA_905067055.2	AG032	Oryza	Oryza	Pyricularia oryzae	Disrupted	Intact	Intact	Intact	Disrupted	Intact	Intact	1	1	1	1	1	1	1
+GCA_905067075.2	PR003	Oryza	Oryza	Pyricularia oryzae	Intact	Disrupted	Intact	Intact	Disrupted	Disrupted	Intact	1	1	1	1	1	1	1
+GCA_905067085.2	San_Andrea	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Missing	Intact	Disrupted	1	1	1	1	0	1	1
+GCA_905109085.1	BTGP-1(b)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109095.1	BTJP-4(12)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109105.1	BTJP-4(11)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109115.1	BTBa-B1	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109125.1	BTBa-B2	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Disrupted	Intact	1	1	1	1	1	1	1
+GCA_905109245.1	BTJP-4(16)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109485.1	BTJP-4(18)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_905109745.1	BTJP-4(6)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_905109775.1	BTTrp-6	Brachiaria	Brachiaria 2	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109785.1	BTJP-4(3)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_905109815.1	BTMP-S-13(1)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109825.1	BTGP-6(g)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905109925.1	BTTrp-5	Brachiaria	Brachiaria 2	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905114805.1	BTGP-6(e)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905114815.1	BTGP-6(f)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905114825.1	BTGP-6(h)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905125175.1	BTJP-4(1)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905186785.1	BTJP-4(5)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_905186795.1	BTMP-S-13(2)	Triticum	Triticum	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Incomplete (assembly)	Intact	1	1	1	1	1	1	1
+GCA_944606235.1	O23	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_944952825.1	GE16_2	M. grisea	M. grisea	Pyricularia grisea	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_944989265.1	GE3	M. grisea	M. grisea	Pyricularia grisea	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCA_963556445.1	Br62	Eleusine	Eleusine	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCF_000002495.2	70-15	Oryza	Oryza	Pyricularia oryzae	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCF_004337985.1	Br36	M. pennisetigena	M. pennisetigena	Pyricularia pennisetigena	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1
+GCF_004355905.1	NI907	M. grisea	M. grisea	Pyricularia grisea	Intact	Intact	Intact	Intact	Intact	Intact	Intact	1	1	1	1	1	1	1

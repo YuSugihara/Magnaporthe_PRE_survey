@@ -1,0 +1,36 @@
+# macOS and editor metadata
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*~
+
+# Office temporary files
+~$*
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Transient workflow files
+*/work/
+work/
+tmp/
+scratch/
+*.fai
+*.gzi
+*.nhr
+*.nin
+*.nsq
+*.phr
+*.pin
+*.psq
